@@ -1,0 +1,17 @@
+give me a c++ code to perform arithmetic operations like addition,subtraction,multilpication and division and it need to take type input from user and provide a output that need to work for all numbers like any irrational numbers ,complex numbers etc any numbers can be input the output should be performed
+git init
+
+# 2. Stage all your project files
+git add .
+
+# 3. Commit the changes with a descriptive message
+git commit -m "Initial commit"
+
+# 4. Rename your default branch to "main" (GitHub's standard)
+git branch -M main
+
+# 5. Link your local project to your online GitHub repository
+git remote add origin https://github.com
+
+# 6. Push your code directly to GitHub and set the default tracking branch
+git push -u origin main
